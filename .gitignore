@@ -1,0 +1,21 @@
+# Dependencies
+**/node_modules/
+
+# Next.js build output and local tooling
+**/.next/
+**/.playwright-cli/
+**/output/
+
+# Environment files and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local build and test artifacts
+**/coverage/
+*.tsbuildinfo
+*.log
+
+# OS/editor files
+.DS_Store
+Thumbs.db

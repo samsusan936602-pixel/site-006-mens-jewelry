@@ -1,0 +1,24 @@
+:root {
+  --bg: #1C1E22;
+  --bg-secondary: #141518;
+  --surface: #222428;
+  --surface-elevated: #2A2D32;
+  --text: #E8E6E1;
+  --text-secondary: #A8A6A1;
+  --text-muted: #6B6965;
+  --accent: #C66B4E;
+  --accent-hover: #D17A5D;
+  --accent-glow: rgba(198, 107, 78, 0.15);
+  --accent-glow-strong: rgba(198, 107, 78, 0.3);
+  --border: rgba(232, 230, 225, 0.08);
+  --border-light: rgba(232, 230, 225, 0.04);
+  --success: #5A8A3A;
+  --danger: #C0392B;
+  --warning: #D4A017;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --ease-fluid: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+}
