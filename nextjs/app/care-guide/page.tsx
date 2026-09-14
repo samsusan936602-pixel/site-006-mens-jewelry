@@ -15,7 +15,7 @@ const careSections = [
     'Clean with warm water, mild soap, and a soft brush. Dry thoroughly with a lint-free cloth.',
     'Avoid abrasive cleaners, polishing compounds, or ultrasonic cleaners which can wear the gold layer.',
     'Remove before swimming, showering, or exercising to preserve the gold finish.',
-    'With proper care, gold vermeil can maintain its appearance for years. Re-plating is available — contact support@argent.co.',
+    'With proper care, gold vermeil can maintain its appearance for years. Re-plating is available — contact support@qeloratrading.com.',
   ]},
   { icon: Droplets, title: 'Leather Goods', tips: [
     'Keep leather dry. If it gets wet, pat with a dry cloth and let it air dry naturally — never use heat.',

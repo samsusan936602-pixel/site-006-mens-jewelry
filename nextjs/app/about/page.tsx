@@ -1,6 +1,17 @@
-'use client';
-import { Reveal } from '@/components/Reveal';
 import { siteConfig } from '@/config/site';
 export default function AboutPage() {
-  return (<div className="mx-auto max-w-4xl px-4 py-28"><Reveal><h1 className="font-display text-4xl font-bold tracking-tighter text-[var(--text)]">About Argent</h1></Reveal><div className="mt-8 grid gap-8 md:grid-cols-2"><Reveal><div className="space-y-4 text-sm leading-relaxed opacity-75"><p className="text-[var(--text-secondary)]">Argent is a men's jewelry and accessories brand focused on solid metals, honest construction, and repairable design. We believe jewelry should outlast the person who buys it.</p><p className="text-[var(--text-secondary)]">Our pieces use sterling silver (92.5% pure) and gold vermeil (2.5 microns over sterling) — no base metal, no flash plating. Jump rings are soldered, not pinched. Chains can be re-tipped. Leather can be re-stitched.</p><p className="text-[var(--text-secondary)]">This is a product showcase. Orders are not yet being processed. Payment processing, shipping, and customer service will be configured before launch.</p></div></Reveal><Reveal delay={0.1}><div className="border border-[var(--border)] overflow-hidden"><div className="aspect-video overflow-hidden bg-[var(--surface-elevated)] flex items-center justify-center"><span className="text-[var(--text-muted)] text-sm">Workshop photos coming soon</span></div></div></Reveal></div><Reveal className="mt-16"><div id="contact" className="border border-[var(--border)] bg-[var(--surface)] p-8"><h2 className="text-2xl font-display font-bold text-[var(--text)]">Contact Us</h2><p className="mt-2 text-sm text-[var(--text-muted)]">We'd love to hear from you.</p><div className="mt-6 space-y-3 text-sm text-[var(--text-secondary)]"><p>Email: <a href={`mailto:${siteConfig.email}`} className="text-[var(--accent)] link-underline">{siteConfig.email}</a></p><p>Phone: {siteConfig.phone}</p><p>Address: {siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}</p></div></div></Reveal></div>);
+  return <div className="mx-auto max-w-4xl px-4 py-24">
+    <p className="text-sm uppercase tracking-widest text-[var(--accent)]">Jewelry & Accessories</p>
+    <h1 className="font-display text-4xl font-bold mt-4">About Qelora</h1>
+    <p className="mt-8 leading-8 text-[var(--text-secondary)]">Qelora is operated by QELORA TRADING LLC. Explore our collection of necklaces, rings, bracelets, watches and accessories, with product details and available options on each product page.</p>
+    <section className="mt-10 border border-[var(--border)] p-8">
+      <h2 className="font-display text-xl font-semibold">Company Information</h2>
+      <dl className="mt-6 space-y-4 text-sm">
+        <div><dt className="text-[var(--text-muted)]">Registered company</dt><dd className="mt-1">{siteConfig.legal.companyName}</dd></div>
+        <div><dt className="text-[var(--text-muted)]">Registration date</dt><dd className="mt-1">{siteConfig.registeredAt}</dd></div>
+        <div><dt className="text-[var(--text-muted)]">Company address</dt><dd className="mt-1">{siteConfig.address.street}, {siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}, United States</dd></div>
+        <div><dt className="text-[var(--text-muted)]">Customer support</dt><dd className="mt-1"><a href={`mailto:${siteConfig.email}`} className="text-[var(--accent)]">{siteConfig.email}</a></dd></div>
+      </dl>
+    </section>
+  </div>;
 }

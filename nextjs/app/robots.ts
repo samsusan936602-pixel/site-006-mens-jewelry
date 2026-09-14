@@ -5,6 +5,6 @@ export default function robots() {
       allow: '/',
       disallow: ['/api/', '/cart', '/checkout'],
     },
-    sitemap: 'https://argent.co/sitemap.xml',
+    sitemap: 'https://qeloratrading.com/sitemap.xml',
   };
 }

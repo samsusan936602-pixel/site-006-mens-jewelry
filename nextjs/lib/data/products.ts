@@ -32,37 +32,37 @@ export const products: Product[] = [
         "id": "ojos-pendant-necklace-gold-vermeil-wenamel-linen-w-v1",
         "title": "Linen / 18 in. / Monogram: No",
         "price": 135,
-        "available": false
+        "available": true
       },
       {
         "id": "ojos-pendant-necklace-gold-vermeil-wenamel-linen-w-v2",
         "title": "Linen / 18 in. / Monogram: Yes",
         "price": 155,
-        "available": false
+        "available": true
       },
       {
         "id": "ojos-pendant-necklace-gold-vermeil-wenamel-linen-w-v3",
         "title": "Sky Blue / 18 in. / Monogram: No",
         "price": 135,
-        "available": false
+        "available": true
       },
       {
         "id": "ojos-pendant-necklace-gold-vermeil-wenamel-linen-w-v4",
         "title": "Sky Blue / 18 in. / Monogram: Yes",
         "price": 155,
-        "available": false
+        "available": true
       },
       {
         "id": "ojos-pendant-necklace-gold-vermeil-wenamel-linen-w-v5",
         "title": "Green / 18 in. / Monogram: No",
         "price": 135,
-        "available": false
+        "available": true
       },
       {
         "id": "ojos-pendant-necklace-gold-vermeil-wenamel-linen-w-v6",
         "title": "Green / 18 in. / Monogram: Yes",
         "price": 155,
-        "available": false
+        "available": true
       },
       {
         "id": "ojos-pendant-necklace-gold-vermeil-wenamel-linen-w-v7",
@@ -113,37 +113,37 @@ export const products: Product[] = [
         "id": "ojos-pendant-necklace-gold-vermeil-wenamel-green-w-v1",
         "title": "Green / 18 in. / Monogram: No",
         "price": 135,
-        "available": false
+        "available": true
       },
       {
         "id": "ojos-pendant-necklace-gold-vermeil-wenamel-green-w-v2",
         "title": "Green / 18 in. / Monogram: Yes",
         "price": 155,
-        "available": false
+        "available": true
       },
       {
         "id": "ojos-pendant-necklace-gold-vermeil-wenamel-green-w-v3",
         "title": "Sky Blue / 18 in. / Monogram: No",
         "price": 135,
-        "available": false
+        "available": true
       },
       {
         "id": "ojos-pendant-necklace-gold-vermeil-wenamel-green-w-v4",
         "title": "Sky Blue / 18 in. / Monogram: Yes",
         "price": 155,
-        "available": false
+        "available": true
       },
       {
         "id": "ojos-pendant-necklace-gold-vermeil-wenamel-green-w-v5",
         "title": "Linen / 18 in. / Monogram: No",
         "price": 135,
-        "available": false
+        "available": true
       },
       {
         "id": "ojos-pendant-necklace-gold-vermeil-wenamel-green-w-v6",
         "title": "Linen / 18 in. / Monogram: Yes",
         "price": 155,
-        "available": false
+        "available": true
       },
       {
         "id": "ojos-pendant-necklace-gold-vermeil-wenamel-green-w-v7",
@@ -206,13 +206,13 @@ export const products: Product[] = [
         "id": "ojos-pendant-necklace-gold-vermeil-wenamel-black-w-v3",
         "title": "Sky Blue / 18 in. / Monogram: No",
         "price": 135,
-        "available": false
+        "available": true
       },
       {
         "id": "ojos-pendant-necklace-gold-vermeil-wenamel-black-w-v4",
         "title": "Sky Blue / 18 in. / Monogram: Yes",
         "price": 155,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -263,13 +263,13 @@ export const products: Product[] = [
         "id": "ojos-pendant-necklace-sterling-silver-wenamel-green-v3",
         "title": "Linen / 21 in. / Monogram: No",
         "price": 175,
-        "available": false
+        "available": true
       },
       {
         "id": "ojos-pendant-necklace-sterling-silver-wenamel-green-v4",
         "title": "Linen / ancho / Monogram: Yes",
         "price": 195,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -308,13 +308,13 @@ export const products: Product[] = [
         "id": "fusion-pendant-necklace-gold-silver-v1",
         "title": "Polished gold/silver / Monogram: No / 24 in.",
         "price": 125,
-        "available": false
+        "available": true
       },
       {
         "id": "fusion-pendant-necklace-gold-silver-v2",
         "title": "Polished gold/silver / Monogram: Yes / 24 in.",
         "price": 125,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -353,13 +353,13 @@ export const products: Product[] = [
         "id": "anchor-necklace-gold-plated-v1",
         "title": "Polished Gold / 27 in. / Monogram: Yes",
         "price": 160,
-        "available": false
+        "available": true
       },
       {
         "id": "anchor-necklace-gold-plated-v2",
         "title": "Polished Gold / 27 in. / Monogram: No",
         "price": 140,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -440,13 +440,13 @@ export const products: Product[] = [
         "id": "mini-dove-pendant-necklace-wsandenamel-sterling-silver-v1",
         "title": "Sand / 24 in. / Monogram: No",
         "price": 84,
-        "available": false
+        "available": true
       },
       {
         "id": "mini-dove-pendant-necklace-wsandenamel-sterling-silver-v2",
         "title": "Sand / 24 in. / Monogram: Yes",
         "price": 104,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -572,13 +572,13 @@ export const products: Product[] = [
         "id": "umbra-sapphire-pendant-necklace-gold-vermeil-wenamel-blue-v1",
         "title": "Blue / 21 in. / Monogram: No",
         "price": 91,
-        "available": false
+        "available": true
       },
       {
         "id": "umbra-sapphire-pendant-necklace-gold-vermeil-wenamel-blue-v2",
         "title": "Blue / 21 in. / Monogram: Yes",
         "price": 111,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -748,13 +748,13 @@ export const products: Product[] = [
         "id": "lennox-sodalite-pendant-necklace-sterling-silver-blue-v1",
         "title": "Blue / 24 in. / Monogram: No",
         "price": 105,
-        "available": false
+        "available": true
       },
       {
         "id": "lennox-sodalite-pendant-necklace-sterling-silver-blue-v2",
         "title": "Blue / 24 in. / Monogram: Yes",
         "price": 125,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -836,13 +836,13 @@ export const products: Product[] = [
         "id": "taurus-nyle-pendant-necklace-sterling-silver-v1",
         "title": "Polished Silver / 21 in. / Monogram: No",
         "price": 79,
-        "available": false
+        "available": true
       },
       {
         "id": "taurus-nyle-pendant-necklace-sterling-silver-v2",
         "title": "Polished Silver / 21 in. / Monogram: Yes",
         "price": 94,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -924,13 +924,13 @@ export const products: Product[] = [
         "id": "enzo-pendant-necklace-sterling-silver-wblackenamel-v1",
         "title": "Black / 24 in. / Monogram: No",
         "price": 145,
-        "available": false
+        "available": true
       },
       {
         "id": "enzo-pendant-necklace-sterling-silver-wblackenamel-v2",
         "title": "Black / 24 in. / Monogram: Yes",
         "price": 165,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -968,13 +968,13 @@ export const products: Product[] = [
         "id": "victoria-pendant-necklace-gold-vermeil-wenamel-red-v1",
         "title": "Red / 24 in. / Monogram: No",
         "price": 91,
-        "available": false
+        "available": true
       },
       {
         "id": "victoria-pendant-necklace-gold-vermeil-wenamel-red-v2",
         "title": "Red / 24 in. / Monogram: Yes",
         "price": 111,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -1071,13 +1071,13 @@ export const products: Product[] = [
         "id": "heart-signet-ring-gold-vermeil-polished-gold-v11",
         "title": "Polished Gold / 8 / Monogram: No",
         "price": 165,
-        "available": false
+        "available": true
       },
       {
         "id": "heart-signet-ring-gold-vermeil-polished-gold-v12",
         "title": "Polished Gold / 8 / Monogram: Yes",
         "price": 185,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -1420,31 +1420,31 @@ export const products: Product[] = [
         "id": "lennox-onyx-ring-gold-vermeil-v3",
         "title": "Gold Vermeil/Black / 7",
         "price": 215,
-        "available": false
+        "available": true
       },
       {
         "id": "lennox-onyx-ring-gold-vermeil-v4",
         "title": "Gold Vermeil/Black / 8",
         "price": 215,
-        "available": false
+        "available": true
       },
       {
         "id": "lennox-onyx-ring-gold-vermeil-v5",
         "title": "Gold Vermeil/Black / 9",
         "price": 215,
-        "available": false
+        "available": true
       },
       {
         "id": "lennox-onyx-ring-gold-vermeil-v6",
         "title": "Gold Vermeil/Black / 10",
         "price": 215,
-        "available": false
+        "available": true
       },
       {
         "id": "lennox-onyx-ring-gold-vermeil-v7",
         "title": "Gold Vermeil/Black / 11",
         "price": 215,
-        "available": false
+        "available": true
       },
       {
         "id": "lennox-onyx-ring-gold-vermeil-v8",
@@ -1487,13 +1487,13 @@ export const products: Product[] = [
         "id": "6mm-axel-ring-gold-vermeil-polished-gold-v1",
         "title": "Polished Gold / 8 / Monogram: No",
         "price": 225,
-        "available": false
+        "available": true
       },
       {
         "id": "6mm-axel-ring-gold-vermeil-polished-gold-v2",
         "title": "Polished Gold / 8 / Monogram: Yes",
         "price": 245,
-        "available": false
+        "available": true
       },
       {
         "id": "6mm-axel-ring-gold-vermeil-polished-gold-v3",
@@ -1574,19 +1574,19 @@ export const products: Product[] = [
         "id": "echo-emerald-ring-14k-gold-v2",
         "title": "Polished Gold/Emeralds / 7",
         "price": 300,
-        "available": false
+        "available": true
       },
       {
         "id": "echo-emerald-ring-14k-gold-v3",
         "title": "Polished Gold/Emeralds / 6",
         "price": 300,
-        "available": false
+        "available": true
       },
       {
         "id": "echo-emerald-ring-14k-gold-v4",
         "title": "Polished Gold/Emeralds / 5",
         "price": 300,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -1781,13 +1781,13 @@ export const products: Product[] = [
         "id": "valor-spinels-signet-ring-sterling-silver-polished-silver-v1",
         "title": "Polished Silver / 8",
         "price": 185,
-        "available": false
+        "available": true
       },
       {
         "id": "valor-spinels-signet-ring-sterling-silver-polished-silver-v2",
         "title": "Polished Silver / 9",
         "price": 185,
-        "available": false
+        "available": true
       },
       {
         "id": "valor-spinels-signet-ring-sterling-silver-polished-silver-v3",
@@ -1842,19 +1842,19 @@ export const products: Product[] = [
         "id": "totem-topaz-ring-sterling-silver-blue-v1",
         "title": "Midnight Blue / 8",
         "price": 175,
-        "available": false
+        "available": true
       },
       {
         "id": "totem-topaz-ring-sterling-silver-blue-v2",
         "title": "Midnight Blue / 9",
         "price": 175,
-        "available": false
+        "available": true
       },
       {
         "id": "totem-topaz-ring-sterling-silver-blue-v3",
         "title": "Midnight Blue / 10",
         "price": 175,
-        "available": false
+        "available": true
       },
       {
         "id": "totem-topaz-ring-sterling-silver-blue-v4",
@@ -2026,13 +2026,13 @@ export const products: Product[] = [
         "id": "mati-eye-ring-sterling-silver-polished-silver-v4",
         "title": "Polished Silver / 11",
         "price": 145,
-        "available": false
+        "available": true
       },
       {
         "id": "mati-eye-ring-sterling-silver-polished-silver-v5",
         "title": "Polished Silver / 12",
         "price": 145,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -2112,19 +2112,19 @@ export const products: Product[] = [
         "id": "pina-ring-gold-vermeil-v1",
         "title": "Polished Gold / 9",
         "price": 75,
-        "available": false
+        "available": true
       },
       {
         "id": "pina-ring-gold-vermeil-v2",
         "title": "Polished Gold / 10",
         "price": 75,
-        "available": false
+        "available": true
       },
       {
         "id": "pina-ring-gold-vermeil-v3",
         "title": "Polished Gold / 11",
         "price": 75,
-        "available": false
+        "available": true
       },
       {
         "id": "pina-ring-gold-vermeil-v4",
@@ -2328,13 +2328,13 @@ export const products: Product[] = [
         "id": "nexus-wrap-bracelet-gold-vermeil-polished-v1",
         "title": "Black / S",
         "price": 85,
-        "available": false
+        "available": true
       },
       {
         "id": "nexus-wrap-bracelet-gold-vermeil-polished-v2",
         "title": "Black / M",
         "price": 85,
-        "available": false
+        "available": true
       },
       {
         "id": "nexus-wrap-bracelet-gold-vermeil-polished-v3",
@@ -2400,19 +2400,19 @@ export const products: Product[] = [
         "id": "nexus-wrap-bracelet-gold-vermeil-polished-v13",
         "title": "Salmon / S",
         "price": 85,
-        "available": false
+        "available": true
       },
       {
         "id": "nexus-wrap-bracelet-gold-vermeil-polished-v14",
         "title": "Salmon / M",
         "price": 85,
-        "available": false
+        "available": true
       },
       {
         "id": "nexus-wrap-bracelet-gold-vermeil-polished-v15",
         "title": "Salmon / L",
         "price": 85,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -2463,7 +2463,7 @@ export const products: Product[] = [
         "id": "cruz-leather-bracelet-gold-vermeil-2-v3",
         "title": "Black / S",
         "price": 115,
-        "available": false
+        "available": true
       },
       {
         "id": "cruz-leather-bracelet-gold-vermeil-2-v4",
@@ -2481,7 +2481,7 @@ export const products: Product[] = [
         "id": "cruz-leather-bracelet-gold-vermeil-2-v6",
         "title": "Light Navy / S",
         "price": 115,
-        "available": false
+        "available": true
       },
       {
         "id": "cruz-leather-bracelet-gold-vermeil-2-v7",
@@ -2499,7 +2499,7 @@ export const products: Product[] = [
         "id": "cruz-leather-bracelet-gold-vermeil-2-v9",
         "title": "Brown / S",
         "price": 115,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -2550,7 +2550,7 @@ export const products: Product[] = [
         "id": "cruz-leather-bracelet-gold-vermeil-1-v3",
         "title": "Light Navy / S",
         "price": 115,
-        "available": false
+        "available": true
       },
       {
         "id": "cruz-leather-bracelet-gold-vermeil-1-v4",
@@ -2568,7 +2568,7 @@ export const products: Product[] = [
         "id": "cruz-leather-bracelet-gold-vermeil-1-v6",
         "title": "Brown / S",
         "price": 115,
-        "available": false
+        "available": true
       },
       {
         "id": "cruz-leather-bracelet-gold-vermeil-1-v7",
@@ -2586,7 +2586,7 @@ export const products: Product[] = [
         "id": "cruz-leather-bracelet-gold-vermeil-1-v9",
         "title": "Black / S",
         "price": 115,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -2661,7 +2661,7 @@ export const products: Product[] = [
         "id": "orson-loop-leather-bracelet-sterling-silver-2-v7",
         "title": "Black / S",
         "price": 95,
-        "available": false
+        "available": true
       },
       {
         "id": "orson-loop-leather-bracelet-sterling-silver-2-v8",
@@ -2742,7 +2742,7 @@ export const products: Product[] = [
         "id": "cruz-leather-bracelet-sterling-silver-1-v6",
         "title": "Black / S",
         "price": 105,
-        "available": false
+        "available": true
       },
       {
         "id": "cruz-leather-bracelet-sterling-silver-1-v7",
@@ -2847,7 +2847,7 @@ export const products: Product[] = [
         "id": "cruz-leather-bracelet-sterling-silver-2-v9",
         "title": "Black / S",
         "price": 105,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -2902,7 +2902,7 @@ export const products: Product[] = [
         "id": "nexus-rope-bracelet-sterling-silver-5-v4",
         "title": "Black/Steel / S",
         "price": 85,
-        "available": false
+        "available": true
       },
       {
         "id": "nexus-rope-bracelet-sterling-silver-5-v5",
@@ -2920,19 +2920,19 @@ export const products: Product[] = [
         "id": "nexus-rope-bracelet-sterling-silver-5-v7",
         "title": "Slate/Steel / S",
         "price": 85,
-        "available": false
+        "available": true
       },
       {
         "id": "nexus-rope-bracelet-sterling-silver-5-v8",
         "title": "Slate/Steel / M",
         "price": 85,
-        "available": false
+        "available": true
       },
       {
         "id": "nexus-rope-bracelet-sterling-silver-5-v9",
         "title": "Slate/Steel / L",
         "price": 85,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -2969,55 +2969,55 @@ export const products: Product[] = [
         "id": "ares-bracelet-sterling-silver-v1",
         "title": "Teal / M",
         "price": 55,
-        "available": false
+        "available": true
       },
       {
         "id": "ares-bracelet-sterling-silver-v2",
         "title": "Teal / L",
         "price": 55,
-        "available": false
+        "available": true
       },
       {
         "id": "ares-bracelet-sterling-silver-v3",
         "title": "Teal / S",
         "price": 55,
-        "available": false
+        "available": true
       },
       {
         "id": "ares-bracelet-sterling-silver-v4",
         "title": "Dark Blue / M",
         "price": 55,
-        "available": false
+        "available": true
       },
       {
         "id": "ares-bracelet-sterling-silver-v5",
         "title": "Dark Blue / L",
         "price": 55,
-        "available": false
+        "available": true
       },
       {
         "id": "ares-bracelet-sterling-silver-v6",
         "title": "Dark Blue / S",
         "price": 55,
-        "available": false
+        "available": true
       },
       {
         "id": "ares-bracelet-sterling-silver-v7",
         "title": "Black / M",
         "price": 55,
-        "available": false
+        "available": true
       },
       {
         "id": "ares-bracelet-sterling-silver-v8",
         "title": "Black / L",
         "price": 55,
-        "available": false
+        "available": true
       },
       {
         "id": "ares-bracelet-sterling-silver-v9",
         "title": "Black / S",
         "price": 55,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -3056,19 +3056,19 @@ export const products: Product[] = [
         "id": "orson-pull-bungee-rope-bracelet-gold-vermeil-4-v1",
         "title": "Cream/Black / O/S",
         "price": 85,
-        "available": false
+        "available": true
       },
       {
         "id": "orson-pull-bungee-rope-bracelet-gold-vermeil-4-v2",
         "title": "Black/Brown / O/S",
         "price": 85,
-        "available": false
+        "available": true
       },
       {
         "id": "orson-pull-bungee-rope-bracelet-gold-vermeil-4-v3",
         "title": "Cobalt Blue / O/S",
         "price": 85,
-        "available": false
+        "available": true
       },
       {
         "id": "orson-pull-bungee-rope-bracelet-gold-vermeil-4-v4",
@@ -3254,25 +3254,25 @@ export const products: Product[] = [
         "id": "nexus-leather-bracelet-sterling-silver-2-v1",
         "title": "Light Navy / S",
         "price": 95,
-        "available": false
+        "available": true
       },
       {
         "id": "nexus-leather-bracelet-sterling-silver-2-v2",
         "title": "Light Navy / M",
         "price": 95,
-        "available": false
+        "available": true
       },
       {
         "id": "nexus-leather-bracelet-sterling-silver-2-v3",
         "title": "Light Navy / L",
         "price": 95,
-        "available": false
+        "available": true
       },
       {
         "id": "nexus-leather-bracelet-sterling-silver-2-v4",
         "title": "Solid Black / S",
         "price": 95,
-        "available": false
+        "available": true
       },
       {
         "id": "nexus-leather-bracelet-sterling-silver-2-v5",
@@ -3801,7 +3801,7 @@ export const products: Product[] = [
         "id": "screw-cuff-rope-bracelet-silver-tone-polished-red-os-red-v1",
         "title": "Red / O/S",
         "price": 75,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -3838,7 +3838,7 @@ export const products: Product[] = [
         "id": "screw-cuff-rope-bracelet-silver-tone-polished-navy-os-navy-blue-v1",
         "title": "Navy Blue / O/S",
         "price": 75,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -3875,7 +3875,7 @@ export const products: Product[] = [
         "id": "screw-cuff-rope-bracelet-silver-tone-polished-light-blue-os-light-blue-v1",
         "title": "Light Blue / O/S",
         "price": 75,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -3910,13 +3910,13 @@ export const products: Product[] = [
         "id": "ames-leather-bracelet-sterling-silver-black-v1",
         "title": "Black / M",
         "price": 95,
-        "available": false
+        "available": true
       },
       {
         "id": "ames-leather-bracelet-sterling-silver-black-v2",
         "title": "Black / L",
         "price": 95,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -3952,7 +3952,7 @@ export const products: Product[] = [
         "id": "avi-bracelet-gold-vermeil-wheishi-beads-red-v1",
         "title": "Red / S",
         "price": 125,
-        "available": false
+        "available": true
       },
       {
         "id": "avi-bracelet-gold-vermeil-wheishi-beads-red-v2",
@@ -4037,7 +4037,7 @@ export const products: Product[] = [
         "id": "automatic-sport-timer-42mm-limited-edition-bronze-0923-v1",
         "title": "One Size",
         "price": 1795,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -4661,7 +4661,7 @@ export const products: Product[] = [
         "id": "volition-america-minuteman-dress-watch-42-mm-v1",
         "title": "One Size",
         "price": 745,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -4927,7 +4927,7 @@ export const products: Product[] = [
         "id": "leatherback-sea-turtle-giant-44mm-outdoor-watch-sand-v1",
         "title": "One Size",
         "price": 475,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -4961,25 +4961,25 @@ export const products: Product[] = [
         "id": "htc-belt-black-leather-w-silver-studs-turquoise-stones-sn32-tq-0-75-v1",
         "title": "32",
         "price": 3500,
-        "available": false
+        "available": true
       },
       {
         "id": "htc-belt-black-leather-w-silver-studs-turquoise-stones-sn32-tq-0-75-v2",
         "title": "34",
         "price": 3500,
-        "available": false
+        "available": true
       },
       {
         "id": "htc-belt-black-leather-w-silver-studs-turquoise-stones-sn32-tq-0-75-v3",
         "title": "36",
         "price": 3500,
-        "available": false
+        "available": true
       },
       {
         "id": "htc-belt-black-leather-w-silver-studs-turquoise-stones-sn32-tq-0-75-v4",
         "title": "38",
         "price": 3500,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -5340,7 +5340,7 @@ export const products: Product[] = [
         "id": "attractions-garrison-belt-brown-x-brass-v2",
         "title": "#2 W32 - W40",
         "price": 1650,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],
@@ -5379,7 +5379,7 @@ export const products: Product[] = [
         "id": "attractions-garrison-belt-black-x-brass-v2",
         "title": "#2 W32 - W40",
         "price": 1650,
-        "available": false
+        "available": true
       }
     ],
     "materials": [],

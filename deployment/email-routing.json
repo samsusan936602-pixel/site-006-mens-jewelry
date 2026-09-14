@@ -1,0 +1,23 @@
+{
+  "id": "780c3547af2b4565a26d28a9a860afd3",
+  "tag": "780c3547af2b4565a26d28a9a860afd3",
+  "name": "Qelora support to Gmail",
+  "matchers": [
+    {
+      "type": "literal",
+      "field": "to",
+      "value": "support@qeloratrading.com"
+    }
+  ],
+  "actions": [
+    {
+      "type": "forward",
+      "value": [
+        "caophan1230@gmail.com"
+      ]
+    }
+  ],
+  "enabled": true,
+  "priority": 0,
+  "source": "api"
+}

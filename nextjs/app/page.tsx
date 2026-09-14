@@ -178,9 +178,9 @@ export default function HomePage() {
       </div>
     </section>
 
-    {/* 4. WHY ARGENT */}
+    {/* 4. WHY QELORA */}
     <section className="py-24 lg:py-32 max-w-[1400px] mx-auto px-4 lg:px-8">
-      <RevealOnScroll className="mb-12"><h2 className="font-display text-4xl lg:text-5xl tracking-tighter font-bold"><span className="metal-text">Why Argent</span></h2></RevealOnScroll>
+      <RevealOnScroll className="mb-12"><h2 className="font-display text-4xl lg:text-5xl tracking-tighter font-bold"><span className="metal-text">Why Qelora</span></h2></RevealOnScroll>
       <div className="space-y-0">
         {principles.map((p, i) => (
           <RevealOnScroll key={i} delay={i * 0.1}>

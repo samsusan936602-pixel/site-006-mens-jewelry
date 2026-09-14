@@ -16,7 +16,7 @@ interface AuthState {
   hydrate: () => void;
 }
 
-const STORAGE_KEY = 'argent-auth';
+const STORAGE_KEY = 'qelora-auth';
 
 export const useAuth = create<AuthState>((set) => ({
   user: null,

@@ -1,0 +1,51 @@
+[
+  {
+    "requested": "https://qeloratrading.com/",
+    "ua": "Mozilla/5.0",
+    "status": 200,
+    "final": "https://qeloratrading.com/",
+    "server": "cloudflare"
+  },
+  {
+    "requested": "https://qeloratrading.com/robots.txt",
+    "ua": "GPTBot",
+    "status": 200,
+    "final": "https://qeloratrading.com/robots.txt",
+    "server": "cloudflare"
+  },
+  {
+    "requested": "https://qeloratrading.com/product/fusion-pendant-necklace-gold-silver",
+    "ua": "GPTBot",
+    "status": 200,
+    "final": "https://qeloratrading.com/product/fusion-pendant-necklace-gold-silver",
+    "server": "cloudflare"
+  },
+  {
+    "requested": "https://qeloratrading.com/product/fusion-pendant-necklace-gold-silver",
+    "ua": "Googlebot",
+    "status": 200,
+    "final": "https://qeloratrading.com/product/fusion-pendant-necklace-gold-silver",
+    "server": "cloudflare"
+  },
+  {
+    "requested": "http://qeloratrading.com/",
+    "ua": "Mozilla/5.0",
+    "status": 200,
+    "final": "https://qeloratrading.com/",
+    "server": "cloudflare"
+  },
+  {
+    "requested": "https://www.qeloratrading.com/",
+    "ua": "Mozilla/5.0",
+    "status": 200,
+    "final": "https://qeloratrading.com/",
+    "server": "cloudflare"
+  },
+  {
+    "requested": "https://kavirotrading.com/",
+    "ua": "Mozilla/5.0",
+    "status": 200,
+    "final": "https://kavirotrading.com/",
+    "server": "cloudflare"
+  }
+]

@@ -53,7 +53,7 @@ export function Header() {
               <button className="lg:hidden text-[var(--text)]" onClick={() => setMobileOpen(!mobileOpen)}>
                 {mobileOpen ? <X size={24} /> : <Menu size={24} />}
               </button>
-              <Link href="/" className="font-display text-2xl lg:text-3xl font-bold tracking-tight text-[var(--text)] hover:text-[var(--accent)] transition-colors">ARGENT</Link>
+              <Link href="/" className="font-display text-2xl lg:text-3xl font-bold tracking-tight text-[var(--text)] hover:text-[var(--accent)] transition-colors">QELORA</Link>
             </div>
             <nav className="hidden lg:flex items-center gap-8">
               {navLinks.map((link) => (

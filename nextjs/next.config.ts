@@ -2,6 +2,9 @@ import type { NextConfig } from 'next';
 import path from 'path';
 
 const nextConfig: NextConfig = {
+  output: "standalone",
+  experimental: { cpus: 1 },
+  poweredByHeader: false,
   images: { unoptimized: true },
   outputFileTracingRoot: path.join(__dirname),
 };

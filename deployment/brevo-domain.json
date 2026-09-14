@@ -1,0 +1,32 @@
+{
+  "domain": "qeloratrading.com",
+  "verified": true,
+  "authenticated": true,
+  "dns_records": {
+    "dkim_record": null,
+    "dkim1Record": {
+      "type": "CNAME",
+      "value": "b1.qeloratrading-com.dkim.brevo.com",
+      "host_name": "brevo1._domainkey",
+      "status": true
+    },
+    "dkim2Record": {
+      "type": "CNAME",
+      "value": "b2.qeloratrading-com.dkim.brevo.com",
+      "host_name": "brevo2._domainkey",
+      "status": true
+    },
+    "brevo_code": {
+      "type": "TXT",
+      "value": "brevo-code:f7c2f1f9e796a167f255bda0f4316d29",
+      "host_name": "@",
+      "status": true
+    },
+    "dmarc_record": {
+      "type": "TXT",
+      "value": "v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com",
+      "host_name": "_dmarc",
+      "status": true
+    }
+  }
+}

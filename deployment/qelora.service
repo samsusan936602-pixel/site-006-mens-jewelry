@@ -1,0 +1,27 @@
+[Unit]
+Description=Qelora Trading storefront
+After=network.target
+
+[Service]
+Type=simple
+User=qelora
+Group=qelora
+WorkingDirectory=/var/www/qeloratrading/current
+Environment=NODE_ENV=production
+Environment=HOSTNAME=127.0.0.1
+Environment=PORT=3207
+Environment=NEXT_TELEMETRY_DISABLED=1
+ExecStart=/opt/qelora/node-v22.23.2-linux-x64/bin/node server.js
+Restart=on-failure
+RestartSec=5
+MemoryMax=512M
+CPUQuota=80%
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/www/qeloratrading
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

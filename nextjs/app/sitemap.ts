@@ -2,7 +2,7 @@ import { products } from '@/lib/data/products';
 import { categories } from '@/config/site';
 
 export default function sitemap() {
-  const baseUrl = 'https://argent.co';
+  const baseUrl = 'https://qeloratrading.com';
   const staticPages = [
     { url: baseUrl, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 1 },
     { url: `${baseUrl}/shop`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 0.9 },

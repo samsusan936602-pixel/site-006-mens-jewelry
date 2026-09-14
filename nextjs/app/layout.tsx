@@ -11,9 +11,10 @@ const displayFont = Sora({ variable: "--font-display", subsets: ["latin"], weigh
 const bodyFont = DM_Sans({ variable: "--font-body", subsets: ["latin"], weight: ["400", "500", "600"] });
 
 export const metadata: Metadata = {
-  title: "Argent — Men's Jewelry & Accessories",
+  metadataBase: new URL("https://qeloratrading.com"),
+  title: "Qelora — Men's Jewelry & Accessories",
   description: "Refined jewelry and accessories for men who value craftsmanship over trends. Sterling silver, gold vermeil, and full-grain leather.",
-  openGraph: { title: "Argent — Men's Jewelry & Accessories", description: "Refined jewelry for the modern man.", type: "website", locale: "en_US" },
+  openGraph: { title: "Qelora — Men's Jewelry & Accessories", description: "Refined jewelry for the modern man.", type: "website", locale: "en_US" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

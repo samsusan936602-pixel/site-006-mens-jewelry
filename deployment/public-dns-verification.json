@@ -1,0 +1,54 @@
+[
+  {
+    "name": "qeloratrading.com",
+    "type": "A",
+    "status": 0,
+    "answers": [
+      "104.21.96.23",
+      "172.67.150.71"
+    ]
+  },
+  {
+    "name": "qeloratrading.com",
+    "type": "MX",
+    "status": 0,
+    "answers": [
+      "59 route2.mx.cloudflare.net.",
+      "13 route3.mx.cloudflare.net.",
+      "81 route1.mx.cloudflare.net."
+    ]
+  },
+  {
+    "name": "qeloratrading.com",
+    "type": "TXT",
+    "status": 0,
+    "answers": [
+      "brevo-code:f7c2f1f9e796a167f255bda0f4316d29",
+      "v=spf1 include:_spf.mx.cloudflare.net ~all"
+    ]
+  },
+  {
+    "name": "_dmarc.qeloratrading.com",
+    "type": "TXT",
+    "status": 0,
+    "answers": [
+      "v=DMARC1; p=none; rua=mailto:rua@dmarc.brevo.com"
+    ]
+  },
+  {
+    "name": "brevo1._domainkey.qeloratrading.com",
+    "type": "CNAME",
+    "status": 0,
+    "answers": [
+      "b1.qeloratrading-com.dkim.brevo.com."
+    ]
+  },
+  {
+    "name": "brevo2._domainkey.qeloratrading.com",
+    "type": "CNAME",
+    "status": 0,
+    "answers": [
+      "b2.qeloratrading-com.dkim.brevo.com."
+    ]
+  }
+]

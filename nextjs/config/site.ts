@@ -1,13 +1,13 @@
 export const siteConfig = {
-  name: "Argent",
+  name: "Qelora",
   tagline: "Men's Jewelry & Accessories",
   description: "Refined jewelry and accessories for men who value craftsmanship over trends. Sterling silver, gold vermeil, and full-grain leather — built to last.",
-  url: "https://argent.co",
-  email: "support@argent.co",
-  phone: "+1-800-555-0193",
-  address: { street: "1800 Vine St, Suite 300", city: "Los Angeles", state: "CA", zip: "90028", country: "United States" },
+  url: "https://qeloratrading.com",
+  email: "support@qeloratrading.com",
+  registeredAt: "September 10, 2026",
+  address: { street: "60 E S TEMPLE ST STE 400", city: "SALT LAKE CITY", state: "UT", zip: "84111", country: "United States" },
   shipping: { freeThreshold: 50, standardRate: 7.95, expeditedRate: 19.95, overnightRate: 34.95 },
-  legal: { companyName: "Argent Inc.", state: "California", governingLaw: "State of California, United States of America" },
+  legal: { companyName: "QELORA TRADING LLC", state: "California", governingLaw: "State of California, United States of America" },
 };
 
 export const categories = [
