@@ -23,7 +23,7 @@ export default function CartPage() {
         <div className="mt-8 grid gap-8 md:grid-cols-3">
           <div className="md:col-span-2 space-y-4">
             {items.map((item) => (
-              <div key={`${item.productId}-${item.variant}`} className="flex gap-4 rounded-xl p-4"
+              <div key={`${item.productId}-${item.variantId}`} className="flex gap-4 rounded-xl p-4"
                 style={{ border: '1px solid var(--border)', background: 'var(--surface)' }}>
                 <img src={item.image} alt={item.title} className="h-24 w-24 rounded-lg object-cover" />
                 <div className="flex-1">
@@ -31,16 +31,16 @@ export default function CartPage() {
                   <div className="text-xs opacity-50 mt-1">{item.variant}</div>
                   <div className="mt-3 flex items-center justify-between">
                     <div className="flex items-center gap-2">
-                      <button onClick={() => updateQty(item.productId, item.variant, item.qty - 1)}
+                      <button onClick={() => updateQty(item.productId, item.variantId, item.qty - 1)}
                         className="h-7 w-7 rounded border text-sm flex items-center justify-center">-</button>
                       <span className="text-sm w-5 text-center">{item.qty}</span>
-                      <button onClick={() => updateQty(item.productId, item.variant, item.qty + 1)}
+                      <button onClick={() => updateQty(item.productId, item.variantId, item.qty + 1)}
                         className="h-7 w-7 rounded border text-sm flex items-center justify-center">+</button>
                     </div>
                     <span className="font-semibold" style={{ color: 'var(--accent)' }}>{formatUSD(item.price * item.qty)}</span>
                   </div>
                 </div>
-                <button onClick={() => remove(item.productId, item.variant)} className="text-sm opacity-30 hover:opacity-100 self-start">&times;</button>
+                <button onClick={() => remove(item.productId, item.variantId)} className="text-sm opacity-30 hover:opacity-100 self-start">&times;</button>
               </div>
             ))}
           </div>

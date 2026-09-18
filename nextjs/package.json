@@ -6,7 +6,8 @@
     "dev": "next dev -p 3206",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "test:payments": "node --test test/payment-*.test.mjs"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.0",

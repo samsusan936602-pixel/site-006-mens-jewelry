@@ -174,7 +174,7 @@ export default function ProductDetails({ product }: { product: Product }) {
               </div>
               <button
                 onClick={() => {
-                  add({ productId: product.id, title: product.title, price: variant?.price || product.price,
+                  add({ productId: product.id, variantId: variant?.id || product.id, title: product.title, price: variant?.price || product.price,
                     image: images[0], qty, variant: variant?.title || 'Default' });
                   setCart(true);
                 }}
@@ -269,7 +269,7 @@ export default function ProductDetails({ product }: { product: Product }) {
             </div>
             <button
               onClick={() => {
-                add({ productId: product.id, title: product.title, price: variant?.price || product.price,
+                add({ productId: product.id, variantId: variant?.id || product.id, title: product.title, price: variant?.price || product.price,
                   image: images[0], qty: 1, variant: variant?.title || 'Default' });
                 setCart(true);
               }}

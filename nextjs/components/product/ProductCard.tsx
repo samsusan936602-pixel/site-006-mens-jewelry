@@ -9,7 +9,7 @@ import { useUI } from "@/lib/store/ui";
 import { useToast } from "@/components/ui/Toast";
 import { formatUSD } from "@/lib/format";
 
-interface Product { id: string; title: string; description?: string; price: number; compareAtPrice?: number; images: string[]; rating?: number; reviewCount?: number; badge?: string; variants?: { title: string; price?: number; available: boolean }[]; }
+interface Product { id: string; title: string; description?: string; price: number; compareAtPrice?: number; images: string[]; rating?: number; reviewCount?: number; badge?: string; variants?: { id: string; title: string; price?: number; available: boolean }[]; }
 
 export function ProductCard({ product, index = 0 }: { product: Product; index?: number }) {
   const [hovered, setHovered] = useState(false);
@@ -21,7 +21,8 @@ export function ProductCard({ product, index = 0 }: { product: Product; index?: 
 
   const handleQuickAdd = (e: React.MouseEvent) => {
     e.preventDefault(); e.stopPropagation();
-    add({ productId: product.id, title: product.title, price: product.price, image: product.images[0] || "", qty: 1, variant: firstVariant?.title || "Default" });
+    if (!firstVariant || !firstVariant.available) return;
+    add({ productId: product.id, variantId: firstVariant.id, title: product.title, price: firstVariant.price ?? product.price, image: product.images[0] || "", qty: 1, variant: firstVariant.title });
     showToast(`Added ${product.title} to cart`);
     setCart(true);
   };

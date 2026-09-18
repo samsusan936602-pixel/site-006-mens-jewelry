@@ -1,30 +1,5 @@
-"use client";
-import { useState, type FormEvent } from 'react';
-import Link from 'next/link';
-import { useCart, cartTotal } from '@/lib/store/cart';
-import { formatUSD } from '@/lib/format';
-import { siteConfig } from '@/config/site';
-
-export default function CheckoutPage() {
-  const items = useCart(s => s.items);
-  const [step, setStep] = useState(1);
-  const [details, setDetails] = useState({email: '', phone: '', firstName: '', lastName: '', address: '', apartment: '', city: '', state: '', zip: ''});
-  const subtotal = cartTotal(items);
-  const shipping = subtotal >= siteConfig.shipping.freeThreshold ? 0 : siteConfig.shipping.standardRate;
-  const update = (key: keyof typeof details, value: string) => setDetails(d => ({...d, [key]: value}));
-  const next = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); setStep(s => s + 1); };
-  const field = (key: keyof typeof details, label: string, autoComplete: string, required = true, type = 'text') => <label className="block text-sm" key={key} htmlFor={key}>{label}{required ? ' *' : ''}<input id={key} name={key} autoComplete={autoComplete} type={type} required={required} value={details[key]} onChange={e => update(key, e.target.value)} className="input-brand block w-full mt-2 px-4 py-3" /></label>;
-  if (!items.length) return <div className="mx-auto max-w-xl px-4 py-24"><h1 className="text-3xl font-display font-bold">Your cart is empty</h1><Link href="/shop" className="btn-primary inline-block mt-8 px-6 py-3">Browse Products</Link></div>;
-  return <div className="mx-auto max-w-5xl px-4 py-12">
-    <h1 className="font-display text-3xl font-bold">Checkout</h1>
-    <ol aria-label="Checkout progress" className="flex gap-6 my-8 text-sm">{['Contact','Shipping','Review & Payment'].map((label, i) => <li key={label} aria-current={step === i + 1 ? 'step' : undefined} className={step === i + 1 ? 'text-[var(--accent)] font-semibold' : 'text-[var(--text-muted)]'}>{i + 1}. {label}</li>)}</ol>
-    <div className="grid gap-8 md:grid-cols-3">
-      <section className="md:col-span-2 border border-[var(--border)] p-6">
-        {step === 1 && <form onSubmit={next} className="space-y-5"><h2 className="font-display text-xl font-semibold">Contact Information</h2>{field('email','Email address','email',true,'email')}{field('phone','Phone number','tel',false,'tel')}<p className="text-xs text-[var(--text-muted)]">Guest checkout. Your details stay on this page and are not submitted until ordering is available.</p><button className="btn-primary w-full py-3" type="submit">Continue to Shipping</button></form>}
-        {step === 2 && <form onSubmit={next} className="space-y-5"><h2 className="font-display text-xl font-semibold">Shipping Address</h2><div className="grid gap-4 sm:grid-cols-2">{field('firstName','First name','given-name')}{field('lastName','Last name','family-name')}</div>{field('address','Street address','address-line1')}{field('apartment','Apartment, suite, etc.','address-line2',false)}{field('city','City','address-level2')}<div className="grid gap-4 sm:grid-cols-2">{field('state','State','address-level1')}<label className="block text-sm" htmlFor="zip">ZIP code *<input id="zip" name="zip" autoComplete="postal-code" required pattern="[0-9]{5}(-[0-9]{4})?" value={details.zip} onChange={e => update('zip', e.target.value)} className="input-brand block w-full mt-2 px-4 py-3" /></label></div><p className="text-sm">Country: United States</p><div className="flex gap-4"><button type="button" onClick={() => setStep(1)} className="btn-ghost px-4 py-3">Back</button><button type="submit" className="btn-primary flex-1 py-3">Continue to Review</button></div></form>}
-        {step === 3 && <div className="space-y-6"><h2 className="font-display text-xl font-semibold">Review & Payment</h2><div><h3 className="text-sm text-[var(--text-muted)]">Contact</h3><p>{details.email}</p>{details.phone && <p>{details.phone}</p>}</div><div><h3 className="text-sm text-[var(--text-muted)]">Ship to</h3><p>{details.firstName} {details.lastName}</p><p>{details.address}{details.apartment && `, ${details.apartment}`}</p><p>{details.city}, {details.state} {details.zip}</p><p>United States</p></div><div><h3 className="text-sm text-[var(--text-muted)]">Shipping method</h3><p>Standard shipping — {shipping ? formatUSD(shipping) : 'Free'}</p></div><div className="border border-[var(--border)] p-4"><h3 className="font-semibold">Payment is not yet available</h3><p className="mt-2 text-sm text-[var(--text-secondary)]">Online payment is being set up. No order has been placed and you have not been charged. For assistance, contact <a className="text-[var(--accent)]" href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>.</p></div><div className="flex gap-4"><button type="button" onClick={() => setStep(2)} className="btn-ghost px-4 py-3">Back</button><button type="button" disabled className="btn-primary flex-1 py-3 opacity-50 cursor-not-allowed">Pay & Place Order</button></div></div>}
-      </section>
-      <aside className="border border-[var(--border)] p-6 h-fit"><h2 className="font-display text-xl font-semibold">Order Summary</h2><div className="mt-6 space-y-4">{items.map(item => <div className="flex gap-3 text-sm" key={`${item.productId}-${item.variant}`}><img src={item.image} alt="" className="w-12 h-12 object-cover" /><div className="flex-1">{item.title}<p className="text-xs text-[var(--text-muted)]">{item.variant} × {item.qty}</p></div><span>{formatUSD(item.price * item.qty)}</span></div>)}</div><dl className="mt-6 space-y-3 border-t border-[var(--border)] pt-6 text-sm"><div className="flex justify-between"><dt>Subtotal</dt><dd>{formatUSD(subtotal)}</dd></div><div className="flex justify-between"><dt>Shipping</dt><dd>{shipping ? formatUSD(shipping) : 'Free'}</dd></div><div className="flex justify-between"><dt>Tax</dt><dd>Calculated when payment opens</dd></div><div className="flex justify-between font-semibold"><dt>Total before tax</dt><dd>{formatUSD(subtotal + shipping)}</dd></div></dl><p className="mt-6 text-xs text-[var(--text-muted)]">Final tax and availability will be confirmed before payment.</p><Link className="mt-4 inline-block text-sm text-[var(--accent)]" href="/cart">Edit Cart</Link></aside>
-    </div>
-  </div>;
-}
+import { headers } from 'next/headers';
+import Checkout from '@/components/checkout/Checkout';
+export const dynamic='force-dynamic';
+export const metadata={title:'Secure checkout | Qelora',robots:{index:false,follow:false}};
+export default async function CheckoutPage(){const nonce=(await headers()).get('x-nonce')||'';return <Checkout nonce={nonce} />;}

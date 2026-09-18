@@ -16,6 +16,7 @@ export function Header() {
   const [searchQuery, setSearchQuery] = useState("");
   const searchInputRef = useRef<HTMLInputElement>(null);
   const items = useCart((s) => s.items);
+  const hydrateCart = useCart((s) => s.hydrate);
   const count = cartCount(items);
   const setCart = useUI((s) => s.setCart);
   const { isAuthenticated, hydrate } = useAuth();
@@ -27,6 +28,7 @@ export function Header() {
   }, []);
 
   useEffect(() => { hydrate(); }, [hydrate]);
+  useEffect(() => { hydrateCart(); }, [hydrateCart]);
 
   useEffect(() => {
     if (searchOpen && searchInputRef.current) {

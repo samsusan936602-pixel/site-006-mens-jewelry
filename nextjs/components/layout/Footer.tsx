@@ -1,7 +1,6 @@
 "use client";
 import Link from "next/link";
 import { Mail, MapPin } from "lucide-react";
-import { SiAmericanexpress, SiApplepay, SiMastercard, SiPaypal, SiVisa } from "react-icons/si";
 import { siteConfig } from "@/config/site";
 
 
@@ -67,14 +66,7 @@ export function Footer() {
           <div className="flex flex-col xl:flex-row items-center justify-between gap-5">
             <p className="text-xs text-[var(--text-muted)] font-display">© {new Date().getFullYear()} {siteConfig.legal.companyName}. All rights reserved.</p>
             <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-3">
-              <div className="flex flex-wrap items-center justify-center gap-3 text-[var(--text-secondary)]" role="list" aria-label="Payment methods planned for launch">
-                <span className="mr-1 text-[9px] uppercase tracking-[0.18em] font-semibold text-[var(--text-muted)]">Payments at launch</span>
-                <span role="listitem" title="Visa" className="flex h-7 w-10 items-center justify-center rounded-sm border border-[var(--border)] bg-[var(--surface)]" aria-label="Visa"><SiVisa className="h-4 w-7" aria-hidden="true" /></span>
-                <span role="listitem" title="Mastercard" className="flex h-7 w-10 items-center justify-center rounded-sm border border-[var(--border)] bg-[var(--surface)]" aria-label="Mastercard"><SiMastercard className="h-4 w-6" aria-hidden="true" /></span>
-                <span role="listitem" title="American Express" className="flex h-7 w-10 items-center justify-center rounded-sm border border-[var(--border)] bg-[var(--surface)]" aria-label="American Express"><SiAmericanexpress className="h-4 w-6" aria-hidden="true" /></span>
-                <span role="listitem" title="PayPal" className="flex h-7 w-10 items-center justify-center rounded-sm border border-[var(--border)] bg-[var(--surface)]" aria-label="PayPal"><SiPaypal className="h-4 w-4" aria-hidden="true" /></span>
-                <span role="listitem" title="Apple Pay" className="flex h-7 w-10 items-center justify-center rounded-sm border border-[var(--border)] bg-[var(--surface)]" aria-label="Apple Pay"><SiApplepay className="h-5 w-7" aria-hidden="true" /></span>
-              </div>
+              <p className="text-xs text-[var(--text-muted)]">Secure card payment is available at checkout.</p>
               <span className="hidden sm:inline text-xs text-[var(--text-muted)]">·</span>
               <Link href="/accessibility" className="text-xs text-[var(--text-muted)] hover:text-[var(--accent)] transition-colors">Accessibility</Link>
             </div>

@@ -11,6 +11,7 @@ Environment=NODE_ENV=production
 Environment=HOSTNAME=127.0.0.1
 Environment=PORT=3207
 Environment=NEXT_TELEMETRY_DISABLED=1
+EnvironmentFile=/etc/qelora/payments.env
 ExecStart=/opt/qelora/node-v22.23.2-linux-x64/bin/node server.js
 Restart=on-failure
 RestartSec=5
@@ -20,7 +21,7 @@ NoNewPrivileges=true
 PrivateTmp=true
 ProtectSystem=strict
 ProtectHome=true
-ReadWritePaths=/var/www/qeloratrading
+ReadWritePaths=/var/www/qeloratrading /var/lib/qelora-payments /var/lib/qelora-orders
 UMask=0027
 
 [Install]

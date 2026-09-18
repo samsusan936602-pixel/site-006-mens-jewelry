@@ -38,7 +38,7 @@ export function CartDrawer() {
                 <div className="space-y-4">
                   <AnimatePresence>
                     {items.map((item) => (
-                      <motion.div key={`${item.productId}-${item.variant}`} initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }}
+                      <motion.div key={`${item.productId}-${item.variantId}`} initial={{ opacity: 0, x: 20 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -20 }}
                         className="flex gap-4 p-3 bg-[var(--surface)] border border-[var(--border)] rounded-sm">
                         <img src={item.image} alt={item.title} className="w-20 h-20 object-cover rounded-sm flex-shrink-0" />
                         <div className="flex-1 min-w-0">
@@ -46,13 +46,13 @@ export function CartDrawer() {
                           {item.variant && <p className="text-xs text-[var(--text-secondary)] mt-0.5">{item.variant}</p>}
                           <div className="flex items-center justify-between mt-2">
                             <div className="flex items-center gap-2">
-                              <button onClick={() => updateQty(item.productId, item.variant, item.qty - 1)} className="w-7 h-7 flex items-center justify-center bg-[var(--surface-elevated)] hover:bg-[var(--border)] rounded-sm transition-colors"><Minus size={14} className="text-[var(--text-secondary)]" /></button>
+                              <button onClick={() => updateQty(item.productId, item.variantId, item.qty - 1)} className="w-7 h-7 flex items-center justify-center bg-[var(--surface-elevated)] hover:bg-[var(--border)] rounded-sm transition-colors"><Minus size={14} className="text-[var(--text-secondary)]" /></button>
                               <span className="text-sm text-[var(--text)] w-8 text-center">{item.qty}</span>
-                              <button onClick={() => updateQty(item.productId, item.variant, item.qty + 1)} className="w-7 h-7 flex items-center justify-center bg-[var(--surface-elevated)] hover:bg-[var(--border)] rounded-sm transition-colors"><Plus size={14} className="text-[var(--text-secondary)]" /></button>
+                              <button onClick={() => updateQty(item.productId, item.variantId, item.qty + 1)} className="w-7 h-7 flex items-center justify-center bg-[var(--surface-elevated)] hover:bg-[var(--border)] rounded-sm transition-colors"><Plus size={14} className="text-[var(--text-secondary)]" /></button>
                             </div>
                             <span className="text-sm font-medium text-[var(--accent)]">{formatUSD(item.price * item.qty)}</span>
                           </div>
-                          <button onClick={() => remove(item.productId, item.variant)} className="text-xs text-[var(--text-secondary)] hover:text-[var(--danger)] transition-colors mt-1 flex items-center gap-1"><Trash2 size={12} /> Remove</button>
+                          <button onClick={() => remove(item.productId, item.variantId)} className="text-xs text-[var(--text-secondary)] hover:text-[var(--danger)] transition-colors mt-1 flex items-center gap-1"><Trash2 size={12} /> Remove</button>
                         </div>
                       </motion.div>
                     ))}
@@ -64,7 +64,7 @@ export function CartDrawer() {
               <div className="border-t border-[var(--border)] p-6 space-y-4">
                 <div className="flex items-center justify-between"><span className="text-sm uppercase tracking-wider text-[var(--text-secondary)]">Subtotal</span><span className="font-display text-2xl text-[var(--text)]">{formatUSD(total)}</span></div>
                 <p className="text-xs text-[var(--text-secondary)]">Shipping and taxes calculated at checkout</p>
-                <Link href="/checkout" onClick={() => setCart(false)} className="btn-primary w-full px-8 py-4 rounded-sm text-sm uppercase tracking-wider glow-cta text-center block">Checkout</Link>
+                <a href="/checkout" onClick={() => setCart(false)} className="btn-primary w-full px-8 py-4 rounded-sm text-sm uppercase tracking-wider glow-cta text-center block">Checkout</a>
                 <button onClick={() => setCart(false)} className="w-full text-xs text-[var(--text-secondary)] hover:text-[var(--text)] uppercase tracking-wider transition-colors">Continue Shopping</button>
               </div>
             )}
