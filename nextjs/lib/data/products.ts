@@ -2947,7 +2947,7 @@ export const products: Product[] = [
     "slug": "ares-bracelet-sterling-silver",
     "description": "Inspired by maritime adventures, the Ares Bracelet features a reinforced fly-fishing line that's connected by a hardware-inspired lobster clasp closure. Easy, lightweight and a nuanced take on a tradi",
     "longDescription": "Inspired by maritime adventures, the Ares Bracelet features a reinforced fly-fishing line that's connected by a hardware-inspired lobster clasp closure. Easy, lightweight and a nuanced take on a traditional bracelet, the Ares is that unexpected piece that not only pulls an outfit together, but also incites conversation and intrigue.",
-    "price": 55,
+    "price": 79,
     "images": [
       "https://cdn.shopify.com/s/files/1/1994/2941/files/101-0392_color_teal_01.jpg?v=1696006705",
       "https://cdn.shopify.com/s/files/1/1994/2941/files/101-0392_color_teal_02.jpg?v=1696006717",
@@ -2968,55 +2968,55 @@ export const products: Product[] = [
       {
         "id": "ares-bracelet-sterling-silver-v1",
         "title": "Teal / M",
-        "price": 55,
+        "price": 79,
         "available": true
       },
       {
         "id": "ares-bracelet-sterling-silver-v2",
         "title": "Teal / L",
-        "price": 55,
+        "price": 79,
         "available": true
       },
       {
         "id": "ares-bracelet-sterling-silver-v3",
         "title": "Teal / S",
-        "price": 55,
+        "price": 79,
         "available": true
       },
       {
         "id": "ares-bracelet-sterling-silver-v4",
         "title": "Dark Blue / M",
-        "price": 55,
+        "price": 79,
         "available": true
       },
       {
         "id": "ares-bracelet-sterling-silver-v5",
         "title": "Dark Blue / L",
-        "price": 55,
+        "price": 79,
         "available": true
       },
       {
         "id": "ares-bracelet-sterling-silver-v6",
         "title": "Dark Blue / S",
-        "price": 55,
+        "price": 79,
         "available": true
       },
       {
         "id": "ares-bracelet-sterling-silver-v7",
         "title": "Black / M",
-        "price": 55,
+        "price": 79,
         "available": true
       },
       {
         "id": "ares-bracelet-sterling-silver-v8",
         "title": "Black / L",
-        "price": 55,
+        "price": 79,
         "available": true
       },
       {
         "id": "ares-bracelet-sterling-silver-v9",
         "title": "Black / S",
-        "price": 55,
+        "price": 79,
         "available": true
       }
     ],
@@ -3426,7 +3426,7 @@ export const products: Product[] = [
     "slug": "bolt-stud-earring-sterling-silver",
     "description": "A sterling silver stud earring in the shape of a lightning bolt. The flat, polished silhouette is graphic and immediate, with clean angular lines that read clearly even at the small scale of a lobe st",
     "longDescription": "A sterling silver stud earring in the shape of a lightning bolt. The flat, polished silhouette is graphic and immediate, with clean angular lines that read clearly even at the small scale of a lobe stud. No texture, no dimension, just the shape in bright silver. Small enough to wear without drawing much attention, distinct enough that it registers as intentional. Pairs well with other silver pieces or wears alone as a considered daily choice. Sold as a single earring. Post-back closure.",
-    "price": 50,
+    "price": 75,
     "images": [
       "https://cdn.shopify.com/s/files/1/1994/2941/products/105-0307_color_polishedsilver_01.jpg?v=1691205949",
       "https://cdn.shopify.com/s/files/1/1994/2941/files/105-0307_color_polishedsilver_02_1bf7e54a-1ea5-4695-8bc1-6ad2d0a4a4a4.jpg?v=1701213383"
@@ -3445,7 +3445,7 @@ export const products: Product[] = [
       {
         "id": "bolt-stud-earring-sterling-silver-v1",
         "title": "Polished Silver / Single",
-        "price": 50,
+        "price": 75,
         "available": true
       }
     ],
