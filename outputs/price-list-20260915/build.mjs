@@ -1,0 +1,57 @@
+import fs from 'node:fs/promises';
+import { Workbook, SpreadsheetFile } from '@oai/artifact-tool';
+const dir = new URL('.', import.meta.url);
+const raw = JSON.parse((await fs.readFile(new URL('catalog-source.json', dir),'utf8')).replace(/^\uFEFF/,''));
+const products = raw.products;
+const localText = await fs.readFile(new URL('../../nextjs/lib/data/products.ts',dir),'utf8');
+const local = JSON.parse(localText.match(/export const products: Product\[\] = (\[[\s\S]*?\n\]);/)[1]);
+if(JSON.stringify(local)!==JSON.stringify(products)) throw Error('Local and live catalog differ');
+const clean = s => String(s ?? '').replace(/&amp;/g,'&').replace(/&nbsp;/g,' ').replace(/&#39;/g,"'").replace(/&quot;/g,'"').replace(/\bancho\b/g,'Width (measurement not specified)').replace(/\s+/g,' ').trim();
+products.sort((a,b)=>a.category.localeCompare(b.category)||a.title.localeCompare(b.title));
+const variants = products.flatMap(p=>p.variants.map(v=>[p.title,clean(v.title),v.price,'USD',v.available?'Available':'Unavailable',p.category,p.id,v.id,`https://qeloratrading.com/product/${p.id}`]));
+if(products.length!==111||variants.length!==362||new Set(variants.map(v=>v[7])).size!==362) throw Error('Coverage mismatch');
+if(variants.some(v=>typeof v[2]!=='number'||v[2]<0))throw Error('Invalid price');
+const wb = Workbook.create();
+const ps = wb.worksheets.add('Product Catalog');
+const vs = wb.worksheets.add('Variant Prices');
+const productRows = products.map(p=>[clean(p.title),p.category,p.price,'USD',p.variants.length,p.id,`https://qeloratrading.com/product/${p.id}`,clean(p.longDescription || p.description)]);
+function setup(s,title,headers,rows,widths){
+ s.showGridLines=false;
+ const n=rows.length+9;
+ s.getRangeByIndexes(0,0,n,headers.length).format.font={name:'Arial',size:11,color:'#202A35'};
+ s.getRange('A2').values=[[title]];s.getRange('A2').format.font={name:'Arial',size:16,bold:true};
+ s.getRange('A3').values=[['QELORA TRADING LLC']];
+ s.getRange('A4').values=[['Website: https://qeloratrading.com']];
+ s.getRange('A5').values=[['As of September 15, 2026. All unit prices in USD.']];
+ s.getRange('A6').values=[['Product prices exclude shipping and applicable sales tax.']];
+ s.getRange('A7').values=[['Source: https://qeloratrading.com/api/products']];
+ s.getRangeByIndexes(8,0,1,headers.length).values=[headers];
+ s.getRangeByIndexes(9,0,rows.length,headers.length).values=rows;
+ s.getRangeByIndexes(8,0,rows.length+1,headers.length).format.wrapText=true;
+ s.getRangeByIndexes(8,0,rows.length+1,headers.length).format.verticalAlignment='center';
+ widths.forEach((w,i)=>s.getRangeByIndexes(0,i,n,1).format.columnWidth=w);
+ s.getRangeByIndexes(8,0,1,headers.length).format={fill:'#253747',font:{name:'Arial',size:11,bold:true,color:'#FFFFFF'},rowHeight:32,wrapText:true,horizontalAlignment:'center'};
+ s.getRangeByIndexes(9,0,rows.length,headers.length).format.rowHeight=s===ps?125:62;
+ for(let i=0;i<rows.length;i++)if(i%2===1)s.getRangeByIndexes(i+9,0,1,headers.length).format.fill='#F0F3F6';
+ s.tables.add(s===ps?`A9:H${n}`:`A9:I${n}`,true,s===ps?'ProductsTable':'VariantsTable');
+ s.freezePanes.freezeRows(9);
+ s.getRange(`C10:C${n}`).setNumberFormat('"$"#,##0.00');
+}
+setup(ps,'Qelora Product Price List',['Product Name','Category','Catalog Price (USD)','Currency','Variant Count','Product ID','Product URL','Product Description'],productRows,[65,25,19,12,14,48,62,100]);
+setup(vs,'Qelora Complete Variant Prices',['Product Name','Variant / Options','Unit Price (USD)','Currency','Availability','Category','Product ID','Variant ID','Product URL'],variants,[65,60,19,12,17,25,48,52,62]);
+ps.getRange('F2').values=[['111 products across 6 categories. See Variant Prices for every option price.']];
+ps.getRange('F3').values=[['Catalog price is the listing price and may differ from the selected variant price.']];
+vs.getRange('F2').values=[['362 variants. Each row is one catalog option.']];
+vs.getRange('F3').values=[['Contact: support@qeloratrading.com']];
+vs.getRange('F4').values=[['One source option says "ancho" (width) without a measurement.']];
+wb.recalculate();
+for(const s of [ps,vs]){
+ console.log((await wb.inspect({kind:'table',range:`'${s.name}'!A9:E12`,include:'values,formulas',tableMaxRows:4,tableMaxCols:5,maxChars:2000})).ndjson);
+ const img=await wb.render({sheetName:s.name,range:'A1:E13',scale:1.2,format:'png'});
+ await fs.writeFile(new URL(s===ps?'products-preview.png':'variants-preview.png',dir),new Uint8Array(await img.arrayBuffer()));
+}
+console.log((await wb.inspect({kind:'match',searchTerm:'#REF!|#DIV/0!|#VALUE!|#NAME\\?|#NUM!',options:{useRegex:true,maxResults:20},maxChars:1000})).ndjson);
+await (await SpreadsheetFile.exportXlsx(wb)).save(new URL('Qelora_Product_Price_List_2026-09-15.xlsx',dir).pathname.replace(/^\/([A-Z]:)/,'$1'));
+const csv=[['Product Name','Variant / Options','Unit Price (USD)','Currency','Availability','Category','Product ID','Variant ID','Product URL'],...variants].map(r=>r.map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(',')).join('\r\n');
+await fs.writeFile(new URL('Qelora_Variant_Prices_2026-09-15.csv',dir),'\uFEFF'+csv);
+console.log(JSON.stringify({products:products.length,variants:variants.length,min:Math.min(...variants.map(v=>v[2])),max:Math.max(...variants.map(v=>v[2])),localLiveMatch:true}));
